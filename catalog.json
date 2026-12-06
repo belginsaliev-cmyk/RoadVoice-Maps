@@ -1,0 +1,386 @@
+{
+    "schemaVersion":  1,
+    "project":  "Road Voice Europe",
+    "scope":  "Europe and adjacent transcontinental regions",
+    "sourceIndex":  "https://download.geofabrik.de/index-v1.json",
+    "attribution":  "OpenStreetMap contributors",
+    "license":  "ODbL-1.0",
+    "licenseUrl":  "https://www.openstreetmap.org/copyright",
+    "regions":  [
+                    {
+                        "id":  "albania",
+                        "name":  "Albania",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/albania/albania-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "andorra",
+                        "name":  "Andorra",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "armenia",
+                        "name":  "Armenia",
+                        "sourcePbf":  "https://download.geofabrik.de/asia/armenia/armenia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "austria",
+                        "name":  "Austria",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/austria/austria-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "azerbaijan",
+                        "name":  "Azerbaijan",
+                        "sourcePbf":  "https://download.geofabrik.de/asia/azerbaijan/azerbaijan-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "azores",
+                        "name":  "Azores",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/azores/azores-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "belarus",
+                        "name":  "Belarus",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/belarus/belarus-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "belgium",
+                        "name":  "Belgium",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/belgium/belgium-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "bosnia-herzegovina",
+                        "name":  "Bosnia-Herzegovina",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/bosnia-herzegovina/bosnia-herzegovina-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "bulgaria",
+                        "name":  "Bulgaria",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/bulgaria/bulgaria-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "croatia",
+                        "name":  "Croatia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/croatia/croatia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "cyprus",
+                        "name":  "Cyprus",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/cyprus/cyprus-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "czech-republic",
+                        "name":  "Czech Republic",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/czech-republic/czech-republic-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "denmark",
+                        "name":  "Denmark",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/denmark/denmark-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "estonia",
+                        "name":  "Estonia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/estonia/estonia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "faroe-islands",
+                        "name":  "Faroe Islands",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/faroe-islands/faroe-islands-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "finland",
+                        "name":  "Finland",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/finland/finland-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "france",
+                        "name":  "France",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/france/france-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "georgia",
+                        "name":  "Georgia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/georgia/georgia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "germany",
+                        "name":  "Germany",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/germany/germany-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "greece",
+                        "name":  "Greece",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/greece/greece-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "guernsey-jersey",
+                        "name":  "Guernsey and Jersey",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/guernsey-jersey/guernsey-jersey-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "hungary",
+                        "name":  "Hungary",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/hungary/hungary-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "iceland",
+                        "name":  "Iceland",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/iceland/iceland-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "isle-of-man",
+                        "name":  "Isle of Man",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/isle-of-man/isle-of-man-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "italy",
+                        "name":  "Italy",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/italy/italy-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "kazakhstan",
+                        "name":  "Kazakhstan",
+                        "sourcePbf":  "https://download.geofabrik.de/asia/kazakhstan/kazakhstan-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "kosovo",
+                        "name":  "Kosovo",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/kosovo/kosovo-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "latvia",
+                        "name":  "Latvia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/latvia/latvia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "liechtenstein",
+                        "name":  "Liechtenstein",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/liechtenstein/liechtenstein-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "lithuania",
+                        "name":  "Lithuania",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/lithuania/lithuania-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "luxembourg",
+                        "name":  "Luxembourg",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/luxembourg/luxembourg-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "macedonia",
+                        "name":  "Macedonia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/macedonia/macedonia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "malta",
+                        "name":  "Malta",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/malta/malta-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "moldova",
+                        "name":  "Moldova",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/moldova/moldova-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "monaco",
+                        "name":  "Monaco",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/monaco/monaco-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "montenegro",
+                        "name":  "Montenegro",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/montenegro/montenegro-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "netherlands",
+                        "name":  "Netherlands",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/netherlands/netherlands-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "norway",
+                        "name":  "Norway",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/norway/norway-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "poland",
+                        "name":  "Poland",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/poland/poland-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "portugal",
+                        "name":  "Portugal",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/portugal/portugal-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "romania",
+                        "name":  "Romania",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/romania/romania-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "russia",
+                        "name":  "Russian Federation",
+                        "sourcePbf":  "https://download.geofabrik.de/russia/russia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "serbia",
+                        "name":  "Serbia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/serbia/serbia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "slovakia",
+                        "name":  "Slovakia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/slovakia/slovakia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "slovenia",
+                        "name":  "Slovenia",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/slovenia/slovenia-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "spain",
+                        "name":  "Spain",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "sweden",
+                        "name":  "Sweden",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/sweden/sweden-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "switzerland",
+                        "name":  "Switzerland",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/switzerland/switzerland-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "turkey",
+                        "name":  "Turkey",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/turkey/turkey-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "ukraine",
+                        "name":  "Ukraine",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/ukraine/ukraine-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    },
+                    {
+                        "id":  "united-kingdom",
+                        "name":  "United Kingdom",
+                        "sourcePbf":  "https://download.geofabrik.de/europe/united-kingdom/united-kingdom-latest.osm.pbf",
+                        "status":  "not_ready",
+                        "package":  null
+                    }
+                ],
+    "testAssets":  [
+                       {
+                           "region":  "netherlands",
+                           "component":  "routing",
+                           "status":  "benchmark_only",
+                           "source":  "https://github.com/librescoot/valhalla-tiles/releases/download/tiles-20261204T050932Z/valhalla_tiles_netherlands.tar",
+                           "bytes":  554721280,
+                           "sha256":  "c7474b11a83f2396861e097d6c7aeca060f5cd8a19211e7ee7cfb7e5eec6b938",
+                           "note":  "Standalone test graph. Not a cross-border production package."
+                       }
+                   ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pbf
+*.pmtiles
+*.mbtiles
+*.tar
+*.sqlite
+*.part*
